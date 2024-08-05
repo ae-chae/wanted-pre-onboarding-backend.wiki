@@ -9,8 +9,8 @@
   feature에서 이슈(기능) 구현이 완료 되면 master 브랜치로 merge <br/> <br/> <br/>
 
 - test: 테스트 코드를 위한 브랜치
-  </br>test / { controller } / { 이슈 번호 } / { 버전 } 형태
-  </br>controller test 진행
+  </br> test / { controller } / { 이슈 번호 } / { 버전 } 형태
+  </br> controller test 진행
 
 </br></br></br>
 
