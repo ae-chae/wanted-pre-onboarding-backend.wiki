@@ -8,21 +8,21 @@
   feature / { 구현 문항 번호 } / { 이슈 번호 } 형태  <br/>
   feature에서 이슈(기능) 구현이 완료 되면 master 브랜치로 merge <br/> <br/> <br/>
 
-- test: 테스트 코드를 위한 브랜치
-  test / { controller } / { 이슈 번호 } / { 버전 } 형태
+- test: 테스트 코드를 위한 브랜치 <br/>
+  test / { controller } / { 이슈 번호 } / { 버전 } 형태 <br/>
   controller test 진행
 
-</br></br></br>
+<br/><br/><br/>
 
 
 ## pr, issue 규칙
-</br>
+<br/>
 기능 태그_feature_작업 버전 - 기능 설명
 > feature는 작업 기능을 설명할 수 있는 대문자 단어
 
 pr 제목은 해당 이슈 마지막 제목 사용
 
-</br></br>
+<br/><br/>
 | pr, issue 태그 | 설명 |
 |--------|------|
 | B | 백엔드 작업 |
@@ -31,11 +31,11 @@ pr 제목은 해당 이슈 마지막 제목 사용
 
 
 ‼️ 예시) B_SEARCH_01 - 검색 기능 구현
-</br> </br>
+<br/><br/>
 ## Commit Prefix
-</br>
+<br/>
 커밋 메세지 : [commit 태그] 추가한 코드에 대해 간략히 설명
-</br></br>
+<br/><br/>
 기본 Rule
 |commit 태그|설명|
 |---|---|
@@ -49,4 +49,4 @@ pr 제목은 해당 이슈 마지막 제목 사용
 `Chore`<br>|위에 모든 태그에 해당하지 않을 시
 
 
-‼️ 예시) [Feat] 검색 기능 추가</br></br>
+‼️ 예시) [Feat] 검색 기능 추가<br/><br/>
